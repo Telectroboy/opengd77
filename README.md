@@ -1,3 +1,7 @@
+# Files comes from this source :https://www.opengd77.com/downloads/releases/
+I'm not the owner or builder. I'm just saving them in a safe place !
+
+
 # Changelog
 
 All notable changes to the OpenGD77 MD9600 firmware between release **20240908** (2024-09-08) and **20260131** (2026-01-31) are documented here. This file is derived from source code comparison; the project did not ship an official changelog.
